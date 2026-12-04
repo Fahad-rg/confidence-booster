@@ -1,0 +1,38 @@
+{
+  "id": "90s-wedding",
+  "name": "90s Wedding (the 'mistake')",
+  "description": "Recreation of the CapCut '90s wedding movies' template by Mehar Ali: soft-oval copies of you over a waterfall, flower wreaths, petals, sparkles. Played first as a fake mistake.",
+  "output": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30
+  },
+  "record": {
+    "seconds": 7.5
+  },
+  "music": {
+    "file": "90s-wedding.m4a",
+    "bpm": 90,
+    "start": 0,
+    "volume": 1,
+    "fadeOut": 0.4
+  },
+  "mirror": true,
+  "grade": {
+    "contrast": 1.05,
+    "saturation": 1.25,
+    "brightness": 0.03
+  },
+  "finish": {
+    "glow": 0.5
+  },
+  "segments": [
+    {"note": "wide shot, pansies bloom", "from": 0.0, "seconds": 1.5, "speed": 0.8, "composite": {"background": "waterfall.jpg", "bgZoom": {"from": 1.0, "to": 1.15, "ease": "linear"}, "layout": "wide"}, "decor": ["pansyRing", "petals", "sparkles"], "transition": "flash"},
+    {"note": "close-up in a rose wreath", "from": 0.4, "seconds": 1.5, "speed": 0.8, "composite": {"background": "waterfall.jpg", "bgZoom": {"from": 1.15, "to": 1.25, "ease": "linear"}, "layout": "single"}, "decor": ["roseRing", "petals", "sparkles", "hearts"]},
+    {"note": "three of you, rose border", "from": 3.4, "seconds": 1.5, "speed": 0.8, "composite": {"background": "waterfall.jpg", "bgZoom": {"from": 1.1, "to": 1.0, "ease": "out"}, "layout": "diagonal"}, "decor": ["roseBorder", "petals"], "transition": "flash"},
+    {"note": "three of you, violet ring", "from": 0.2, "seconds": 1.5, "speed": 0.8, "composite": {"background": "waterfall.jpg", "bgZoom": {"from": 1.0, "to": 1.1, "ease": "linear"}, "layout": "diagonal"}, "decor": ["violetRing", "sparkles", "hearts"]},
+    {"note": "three of you, marigolds", "from": 3.8, "seconds": 1.5, "speed": 0.8, "composite": {"background": "waterfall.jpg", "bgZoom": {"from": 1.1, "to": 1.2, "ease": "linear"}, "layout": "diagonal"}, "decor": ["marigoldRing", "petals"], "transition": "flash"},
+    {"note": "solo in a violet ring", "from": 0.8, "seconds": 0.9, "speed": 0.8, "composite": {"background": "waterfall.jpg", "bgZoom": {"from": 1.2, "to": 1.25, "ease": "linear"}, "layout": "single"}, "decor": ["violetRing", "sparkles", "hearts"]},
+    {"note": "grand finale, all in a row", "from": 0.3, "seconds": 2.1, "speed": 0.8, "composite": {"background": "waterfall.jpg", "bgZoom": {"from": 1.25, "to": 1.1, "ease": "out"}, "layout": "row"}, "decor": ["roseBorder", "petals", "sparkles"], "fadeOut": 0.4}
+  ]
+}

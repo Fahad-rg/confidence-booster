@@ -1,0 +1,74 @@
+{
+  "id": "pull-up",
+  "name": "Pull Up",
+  "description": "Recreation of the CapCut '💸Pull Up' template by xuvel: 20 clips on the beat, dip-to-dark cuts, cream strobe blocks, echo title.",
+  "output": {
+    "width": 720,
+    "height": 960,
+    "fps": 30
+  },
+  "record": {
+    "seconds": 7.5,
+    "cues": [
+      {
+        "at": 0,
+        "text": "Look into the camera. Slow and cool"
+      },
+      {
+        "at": 1.8,
+        "text": "Run a hand through your hair"
+      },
+      {
+        "at": 3.3,
+        "text": "Hands up, frame your face"
+      },
+      {
+        "at": 4.8,
+        "text": "Turn to the side"
+      },
+      {
+        "at": 6.3,
+        "text": "Step back and strike a pose"
+      }
+    ]
+  },
+  "music": {
+    "file": "pull-up.m4a",
+    "bpm": 98,
+    "start": 0,
+    "volume": 1,
+    "fadeOut": 0.25
+  },
+  "mirror": true,
+  "grade": {
+    "preset": "cinematic",
+    "contrast": 1.08,
+    "brightness": -0.02
+  },
+  "finish": {
+    "vignette": 0.35,
+    "grain": 4
+  },
+  "segments": [
+    {"note": "clip 1 (A)", "from": 0.0, "seconds": 1.7, "pulse": {"at": 1.0, "strength": 0.12, "duration": 0.5}, "text": {"content": "PULL UP", "font": "Poppins", "size": 0.137, "y": 0.49, "stroke": "none", "animate": "pop", "at": 1.0, "duration": 0.5333, "echo": {"scale": 1.7, "opacity": 0.3, "grow": 0.25}}, "blocks": [{"frame": -2, "region": "bottom", "size": 0.5, "opacity": 0.5}]},
+    {"note": "clip 2 (B)", "from": 1.9, "seconds": 0.6667, "blocks": [{"frame": 0, "region": "top", "size": 0.5, "opacity": 0.5}], "dipOut": 0.1333, "dipDepth": 0.42},
+    {"note": "clip 3 (C)", "from": 3.4, "seconds": 0.3, "dipIn": 0.0333, "dipOut": 0.0667, "dipDepth": 0.42},
+    {"note": "clip 4 (D)", "from": 4.9, "seconds": 0.3, "dipIn": 0.0333, "dipOut": 0.1, "dipDepth": 0.42},
+    {"note": "clip 5 (E)", "from": 4.1, "seconds": 0.5333, "dipIn": 0.0333, "dipOut": 0.1667, "dipDepth": 0.42},
+    {"note": "clip 6 (F)", "from": 5.5, "seconds": 0.4667, "dipIn": 0.0333, "dipOut": 0.1333, "dipDepth": 0.42},
+    {"note": "clip 7 (G)", "from": 6.4, "seconds": 0.8, "dipIn": 0.0333, "dipOut": 0.1667, "dipDepth": 0.42},
+    {"note": "clip 8 (H)", "from": 6.9, "seconds": 0.5667, "dipIn": 0.0333, "dipOut": 0.1333, "dipDepth": 0.42},
+    {"note": "clip 9 (I)", "from": 2.7, "seconds": 0.3333, "dipIn": 0.0333, "dipOut": 0.1, "dipDepth": 0.42},
+    {"note": "clip 10 (J)", "from": 7.2, "seconds": 0.3, "dipIn": 0.0333, "dipOut": 0.0333, "blocks": [{"frame": 5, "frames": 2, "region": "bottom", "size": 0.57}, {"frame": 7, "region": "bottom", "size": 0.57, "opacity": 0.5}], "dipDepth": 0.42},
+    {"note": "clip 11 (B)", "from": 1.9, "seconds": 0.6, "blocks": [{"frame": 0, "frames": 3, "region": "top", "size": 0.49}], "text": {"content": "PULL UP", "font": "Poppins", "size": 0.137, "y": 0.49, "stroke": "none", "animate": "pop", "at": 0, "duration": 0.4333, "echo": {"scale": 1.7, "opacity": 0.3, "grow": 0.25}}, "dipOut": 0.1333, "dipDepth": 0.42},
+    {"note": "clip 12 (C)", "from": 3.4, "seconds": 0.3, "dipIn": 0.0333, "dipOut": 0.0667, "dipDepth": 0.42},
+    {"note": "clip 13 (D)", "from": 4.9, "seconds": 0.3333, "dipIn": 0.0333, "dipOut": 0.1, "dipDepth": 0.42},
+    {"note": "clip 14 (E)", "from": 4.1, "seconds": 0.3, "dipIn": 0.0333, "dipOut": 0.1, "dipDepth": 0.42},
+    {"note": "clip 15 (F)", "from": 5.5, "seconds": 0.2667, "dipIn": 0.0333, "dipOut": 0.1, "dipDepth": 0.42},
+    {"note": "clip 16 (G)", "from": 6.4, "seconds": 0.3, "dipIn": 0.0333, "dipOut": 0.0667, "dipDepth": 0.42},
+    {"note": "clip 17 (H)", "from": 6.9, "seconds": 0.3333, "dipIn": 0.0333, "blocks": [{"frame": 6, "frames": 2, "region": "bottom", "size": 0.58}, {"frame": 8, "region": "bottom", "size": 0.58, "opacity": 0.5}], "dipDepth": 0.42},
+    {"note": "clip 18 (B)", "from": 1.9, "seconds": 0.6333, "blocks": [{"frame": 0, "frames": 3, "region": "top", "size": 0.49}], "dipOut": 0.2, "dipDepth": 0.42},
+    {"note": "clip 19 (C)", "from": 3.4, "seconds": 0.6333, "dipIn": 0.0333, "dipOut": 0.1333, "dipDepth": 0.42},
+    {"note": "clip 20 (D)", "from": 4.9, "seconds": 0.6, "dipIn": 0.0333, "fadeOut": 0.1667, "dipDepth": 0.42}
+  ]
+}

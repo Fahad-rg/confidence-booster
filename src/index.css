@@ -1,0 +1,43 @@
+@font-face {
+  font-family: 'Anton';
+  src: url('/fonts/Anton-Regular.ttf') format('truetype');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Space Grotesk';
+  src: url('/fonts/SpaceGrotesk.ttf') format('truetype');
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+:root {
+  --bg: #07060b;
+  --ink: #f6f3ff;
+  --muted: #a39fb8;
+  --hot: #ff2d75;
+  --sun: #ffb800;
+  --electric: #6c4dff;
+  --cyan: #19e3ff;
+  --grad: linear-gradient(100deg, var(--sun), var(--hot) 45%, var(--electric));
+  color-scheme: dark;
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
